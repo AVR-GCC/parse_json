@@ -1,0 +1,9 @@
+{
+  "name": "John",
+  "age": 25,
+  "active": false,
+  "balance": 1234.56,
+  "address": null,
+  "hobbies": ["reading", "\"gaming"],
+  "metadata": {"joined": "2024-01-01"}
+}
